@@ -1,0 +1,30 @@
+# ── Python ─────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+
+# ── Jupyter ─────────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+
+# ── Virtual environments ─────────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+
+# ── Environment & secrets ────────────────────────────────────────────────────────
+.env
+.envrc
+secrets.py
+
+# ── Data — raw and cleaned credit application records (potentially sensitive PII)
+data/raw_credit_applications.json
+data/data_cleaned.json
+
+# ── IDE ──────────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+.ruff_cache/
+
+# ── OS ───────────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
