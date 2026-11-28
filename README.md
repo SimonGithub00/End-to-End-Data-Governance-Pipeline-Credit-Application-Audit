@@ -59,6 +59,10 @@ The charts below are taken from the executed notebooks. The dataset is fictional
 | ![Date of birth format distribution](assets/screenshots/01-data-quality-dob-formats.png) | ![Loan approval rates by gender and age](assets/screenshots/02-bias-approval-rates.png) |
 | **Privacy: k-anonymity by quasi-identifier** | **Compliance: GDPR violations by article** |
 | ![k-anonymity by quasi-identifier combination](assets/screenshots/03-privacy-k-anonymity.png) | ![GDPR violations by article](assets/screenshots/04-gdpr-violations.png) |
+| **Bias: gender × age interaction** | **Proxy discrimination: ZIP code clustering** |
+| ![Approval rate trends and heatmap by gender and age group](assets/screenshots/05-bias-gender-age-interaction.png) | ![ZIP code approval rates and K-Means clustering](assets/screenshots/06-bias-zip-code-proxy.png) |
+| **Privacy: l-diversity and homogeneity attack** | **Compliance: EU AI Act scorecard** |
+| ![l-diversity distribution and homogeneous groups](assets/screenshots/07-privacy-l-diversity.png) | ![EU AI Act compliance status and disparate impact ratios](assets/screenshots/08-eu-ai-act-scorecard.png) |
 
 ## Getting Started
 
