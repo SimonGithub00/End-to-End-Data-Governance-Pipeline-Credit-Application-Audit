@@ -28,3 +28,20 @@ data/data_cleaned.json
 # ── OS ───────────────────────────────────────────────────────────────────────────
 .DS_Store
 Thumbs.db
+
+# ── Data — any local dataset files ───────────────────────────────────────────────
+data/
+
+# ── More secrets ─────────────────────────────────────────────────────────────────
+.env.*
+*.pem
+*.key
+credentials*.json
+
+# ── Build / cache / logs ─────────────────────────────────────────────────────────
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+*.log
